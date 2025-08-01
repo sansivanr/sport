@@ -1,0 +1,87 @@
+/* Profile button styling */
+.profile-btn {
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+  }
+  
+  .profile-btn:hover {
+    background-color: #031c34; /* Darker blue on hover */
+  }
+  
+  /* Dropdown box styling */
+  .user-profile-box {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 10px); /* Distance from profile button */
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    width: 220px;
+    opacity: 0;
+    transform: translateY(-10px);
+    animation: fadeIn 0.3s forwards ease-in-out;
+  }
+  
+  /* Content inside dropdown */
+  .user-profile-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .label {
+    font-size: 0.85rem;
+    color: #718096; /* Neutral gray */
+    font-weight: 500;
+  }
+  
+  .username,
+  .email {
+    font-weight: 600;
+    color: #2d3748; /* Dark gray */
+    font-size: 1rem;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  
+  .email {
+    color: #3182ce; /* Blue shade for email */
+  }
+  
+  /* Logout button styling */
+  .logout-btn {
+    background-color: #e53e3e; /* Red color for logout */
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    cursor: pointer;
+    width: 100%;
+    text-align: center;
+  }
+  
+  .logout-btn:hover {
+    background-color: #c53030; /* Darker red */
+  }
+  
+  .logout-btn:active {
+    transform: scale(0.98); /* Slight scale effect */
+  }
+  
+  /* Animation for dropdown box */
+  @keyframes fadeIn {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
